@@ -1,0 +1,129 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Background */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #6a11cb, #5653d4);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Container */
+.container {
+    width: 350px;
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+/* Title */
+h1 {
+    font-size: 22px;
+}
+
+.subtitle {
+    font-size: 14px;
+    color: rgb(12, 14, 81);
+    margin-bottom: 15px;
+}
+
+/* Input Section */
+.input-section {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+input {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #bc8fed;
+}
+
+/* Button */
+button {
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    background: #6a11cb;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #4e0ea5;
+}
+
+/* Section title */
+h2 {
+    margin-bottom: 10px;
+    font-size: 18px;
+    text-align: left;
+}
+
+/* Task list */
+ul {
+    list-style: none;
+}
+
+/* Task card */
+li {
+    background: #f8f8f8;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    text-align: left;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+li:hover {
+    transform: scale(1.02);
+}
+
+/* Task text */
+.task-title {
+    font-weight: bold;
+}
+
+.task-date {
+    font-size: 13px;
+    color: gray;
+}
+
+/* Buttons */
+.task-actions {
+    margin-top: 8px;
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.task-actions button {
+    padding: 5px 8px;
+    font-size: 12px;
+}
+
+/* Completed */
+.completed {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
